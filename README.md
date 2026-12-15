@@ -1,31 +1,31 @@
-# 🌱 PlantScan AI – AI-Powered Plant Identification & Agricultural Advisory System
+#  PlantScan AI – AI-Powered Plant Identification & Agricultural Advisory System
 
 **PlantScan AI** is an AI-powered web application that identifies plants from uploaded images and provides useful agricultural information, crop recommendations, and seasonal advisory based on the identified plant and selected district.
 
-🚀 **Live Website:** https://plant-scan-ai-pearl.vercel.app/
+**Live Website:** https://plant-scan-ai-pearl.vercel.app/
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
 Try PlantScan AI here:
 
-👉 https://plant-scan-ai-pearl.vercel.app/
+https://plant-scan-ai-pearl.vercel.app/
 
 Upload a plant image, select your district, and get plant identification results with agricultural advisory.
 
-## ✨ Features
+## Features
 
-- 🌿 **AI Plant Identification** – Identify plants using uploaded images.
-- 📸 **Image Upload** – Upload plant photographs for analysis.
-- 🎯 **Confidence Score** – View the confidence percentage of identification results.
-- 🔍 **Multiple Predictions** – Displays alternative possible plant matches.
-- 🌾 **Crop Advisory** – Provides crop-related agricultural recommendations.
-- 📍 **District-Based Advisory** – Select a district for relevant agricultural guidance.
-- 🌦️ **Seasonal Recommendations** – Provides seasonal crop advice.
-- ⚡ **Fast API Integration** – Connects the React frontend with a FastAPI backend.
+-  **AI Plant Identification** – Identify plants using uploaded images.
+-  **Image Upload** – Upload plant photographs for analysis.
+-  **Confidence Score** – View the confidence percentage of identification results.
+-  **Multiple Predictions** – Displays alternative possible plant matches.
+-  **Crop Advisory** – Provides crop-related agricultural recommendations.
+-  **District-Based Advisory** – Select a district for relevant agricultural guidance.
+-  **Seasonal Recommendations** – Provides seasonal crop advice.
+-  **Fast API Integration** – Connects the React frontend with a FastAPI backend.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - React.js
@@ -48,7 +48,7 @@ Upload a plant image, select your district, and get plant identification results
 - **Backend:** Render
 - **Version Control:** Git & GitHub
 
-## 🏗️ Project Architecture
+##  Project Architecture
 
 ```text
 PlantScan-AI/
@@ -68,7 +68,7 @@ PlantScan-AI/
 └── README.md
 ```
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the Repository
 
@@ -162,7 +162,7 @@ npm run dev
 
 Open the local URL displayed in your terminal.
 
-## 🔗 API Endpoint
+##  API Endpoint
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -171,7 +171,7 @@ Open the local URL displayed in your terminal.
 
 The plant identification endpoint accepts an image along with district and plant-organ information.
 
-## 🔄 How It Works
+##  How It Works
 
 1. User opens the PlantScan AI website.
 2. User uploads a plant image.
@@ -181,13 +181,13 @@ The plant identification endpoint accepts an image along with district and plant
 6. The application displays the best match and alternative predictions.
 7. Agricultural and seasonal advisory information is presented to the user.
 
-## 🎯 Project Objective
+##  Project Objective
 
 The main objective of PlantScan AI is to make plant identification easier and provide accessible agricultural information through an interactive AI-powered web application.
 
 It aims to help users understand plant species and access useful crop-related guidance.
 
-## 👨‍💻 Developer
+##  Developer
 
 **Koushik Reddy**
 
@@ -195,15 +195,15 @@ B.Tech – Computer Science and Engineering
 
 VIT-AP University
 
-## 🔗 Project Links
+##  Project Links
 
-- 🌐 **Live Website:** https://plant-scan-ai-pearl.vercel.app/
-- 💻 **GitHub Repository:** https://github.com/koushikreddy2461/PlantScan-AI
-- ⚙️ **Backend API:** https://plantscan-ai.onrender.com
-- 📖 **API Documentation:** https://plantscan-ai.onrender.com/docs
+-  **Live Website:** https://plant-scan-ai-pearl.vercel.app/
+-  **GitHub Repository:** https://github.com/koushikreddy2461/PlantScan-AI
+-  **Backend API:** https://plantscan-ai.onrender.com
+-  **API Documentation:** https://plantscan-ai.onrender.com/docs
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+If you find this project interesting, consider giving the repository a star!
 
-**PlantScan AI – Identify Plants. Discover Nature. Empower Agriculture.** 🌱
+**PlantScan AI – Identify Plants. Discover Nature. Empower Agriculture.** 
