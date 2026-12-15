@@ -8,8 +8,7 @@ import {
 } from "lucide-react";
 import "./index.css";
 
-const API = "http://127.0.0.1:8000";
-
+const API = "https://plantscan-ai.onrender.com"
 const districts = [
   "Alluri Sitharama Raju", "Anakapalli", "Ananthapuramu",
   "Annamayya", "Bapatla", "Chittoor",
